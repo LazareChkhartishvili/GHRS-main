@@ -60,6 +60,8 @@ const complexItems = [
   { id: 3, text: "1000+ уроков", image: "/assets/images/camera.svg" },
 ];
 
+// asdasdas
+
 const Header: React.FC<HeaderProps> = ({
   variant = "default",
   title,
